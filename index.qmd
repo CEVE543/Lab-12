@@ -1,16 +1,17 @@
 ---
-title: "Lab 1: Setup & Hello World"
-subtitle: "Julia Installation, GitHub Classroom Workflow, and Quarto Basics"
+title: "Lab 12: ML Weather Downscaling"
+subtitle: "Supervised Learning for Weather Prediction vs Climate Modeling"
 author: CEVE 543 Fall 2025
-date: "2025-08-29"
+date: "2025-11-14"
 type: "lab"
-module: 1
-week: 1
-topics: ["Julia installation", "GitHub workflow", "Quarto basics"]
+module: 2
+week: 12
+topics: ["Neural networks for weather models", "Supervised vs unsupervised approaches", "Climate vs weather model ML challenges"]
 objectives:
-  - "Ensure fully functional software environment"
-  - "Establish reproducible analysis workflow"
-ps_connection: "Establishes the Julia/Quarto/GitHub workflow used throughout PS1"
+  - "Explore supervised learning for weather forecasting"
+  - "Contrast with unsupervised climate applications"
+  - "Understand fundamental differences in data availability"
+ps_connection: "Provides broader context on ML approaches beyond traditional bias correction methods used in PS2"
 
 engine: julia
 
@@ -45,7 +46,8 @@ code-block-font-size: "0.85em"
 
 ## Topics
 
-- Julia installation & configuration
-- GitHub Classroom workflow  
-- Quarto document structure
+- Neural networks for weather forecasting
+- Supervised vs unsupervised learning paradigms
+- Data availability challenges for climate vs weather
+- ML approaches to downscaling and bias correction
 

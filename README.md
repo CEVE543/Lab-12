@@ -1,27 +1,29 @@
-# Lab 1: Setup & Hello World
+# Lab 12: ML Weather Downscaling
 
-**Date:** August 29, 2025 | **Module:** 1 | **Week:** 1
+**Date:** November 14, 2025 | **Module:** 2 | **Week:** 12
 
 ## Overview
 
-This lab ensures every student has a fully functional software environment for the course and resolves installation and configuration issues with instructor support. It establishes the Julia/Quarto/GitHub workflow used throughout Problem Set 1.
+This lab explores machine learning approaches to weather forecasting and downscaling, emphasizing the fundamental differences between supervised learning (weather prediction) and unsupervised approaches (climate modeling). Students will understand how data availability shapes ML methodology choices in atmospheric sciences.
 
 ## Topics Covered
 
-- Julia installation & configuration
-- GitHub Classroom workflow
-- Quarto document structure and basics
-- Debugging setup issues
+- Neural networks for weather forecasting models
+- Supervised vs unsupervised learning paradigms in atmospheric science
+- Data availability challenges for climate vs weather applications
+- ML approaches to downscaling and bias correction
+- Limitations of ML for climate change projections
 
 ## Objectives
 
-- Ensure every student has a fully functional software environment
-- Resolve installation and configuration issues with instructor support
-- Establish reproducible analysis workflow for the course
+- Explore supervised learning for weather forecasting
+- Contrast with unsupervised climate applications from PS2
+- Understand fundamental differences in data availability between weather and climate problems
+- Evaluate when ML methods are appropriate vs traditional approaches
 
 ## Connection to Problem Sets
 
-This lab establishes the Julia/Quarto/GitHub workflow you'll use throughout PS1 for reproducible analysis and report generation.
+This lab provides broader context on ML approaches beyond the traditional bias correction methods used in PS2, helping students understand the supervised/unsupervised learning distinction that affects method choice in atmospheric modeling.
 
 ---
 
